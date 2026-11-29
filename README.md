@@ -218,3 +218,7 @@ k8s/          Kubernetes manifests (Deployments, HPA, KEDA ScaledObject) + READM
 docs/         LOAD_TEST.md (methodology + real measured results)
 tests/        pytest suite
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
